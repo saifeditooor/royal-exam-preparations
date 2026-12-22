@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\nSitemap: https://YOUR-GITHUB-USERNAME.github.io/royal-exam-preparation/sitemap.xml\n

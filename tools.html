@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF & Image Tools | Royal Exam Preparation</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><a class="brand" href="index.html">👑 Royal Exam Preparation</a><nav><a href="index.html">Home</a><a href="class-9.html">Class 9</a><a href="class-10.html">Class 10</a><a href="class-11.html">Class 11</a><a href="class-12.html">Class 12</a></nav></header>
+<main><h1>PDF & Image Tools</h1><p class="muted">Select files from your device. Processing happens in your browser; selected files are not uploaded to this website.</p>
+<div class="panel"><h2>JPG / PNG to PDF</h2><input id="images" type="file" accept="image/jpeg,image/png" multiple><button class="button" id="makePdf">Convert to PDF</button></div>
+<div class="panel"><h2>PDF to JPG</h2><input id="pdfFile" type="file" accept="application/pdf"><button class="button" id="pdfToJpg">Convert pages to JPG</button></div>
+<div class="panel"><h2>Merge PDFs</h2><input id="pdfs" type="file" accept="application/pdf" multiple><button class="button" id="mergePdf">Merge PDFs</button></div>
+<div class="panel"><h2>Resize / compress image</h2><input id="resizeImage" type="file" accept="image/*"><label>Maximum width (px) <input id="maxWidth" type="number" value="1200" min="100"></label><button class="button" id="resizeBtn">Resize and download JPG</button></div>
+<p id="status" class="notice">PDF tools need an internet connection to load their supporting libraries.</p></main>
+<footer>Royal Exam Preparation</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script><script src="tools.js"></script></body></html>
